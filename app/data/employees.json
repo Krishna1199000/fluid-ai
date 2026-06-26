@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Alice",
+    "department": "HR",
+    "manager": "John",
+    "email": "alice@company.com",
+    "title": "HR Specialist"
+  },
+  {
+    "name": "Bob",
+    "department": "Engineering",
+    "manager": "Sarah",
+    "email": "bob@company.com",
+    "title": "Software Engineer"
+  },
+  {
+    "name": "John",
+    "department": "HR",
+    "manager": "CEO",
+    "email": "john@company.com",
+    "title": "HR Director"
+  },
+  {
+    "name": "Sarah",
+    "department": "Engineering",
+    "manager": "CEO",
+    "email": "sarah@company.com",
+    "title": "Engineering Manager"
+  },
+  {
+    "name": "Carol",
+    "department": "Finance",
+    "manager": "David",
+    "email": "carol@company.com",
+    "title": "Financial Analyst"
+  },
+  {
+    "name": "David",
+    "department": "Finance",
+    "manager": "CEO",
+    "email": "david@company.com",
+    "title": "Finance Director"
+  }
+]
